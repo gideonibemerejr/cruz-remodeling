@@ -30,7 +30,7 @@ const About = () => {
 
 						<p data-aos="fade-up" data-aos-delay="600">
 							Cruz Remodeling isn&apos;t just another contractor—we&apos;re your
-							home improvement partner. With over a decade of experience, we
+							home improvement partner. With over a 15 years of experience, we
 							deliver stunning spaces with care and precision.
 						</p>
 
@@ -79,7 +79,7 @@ const About = () => {
 							>
 								<h4 className="text-base xl:text-lg">On-Time Delivery</h4>
 								<p className="card_text">
-									Reliable execution with delays or setbacks.
+									Reliable execution without delays or setbacks.
 								</p>
 							</div>
 						</div>
