@@ -37,9 +37,10 @@ const Hero = () => {
 								data-aos="fade-up"
 								data-aos-delay="800"
 							>
-								At Cruz Remodeling, we reimagine spaces with precision, passion,
-								and purpose. From kitchens to living rooms, we elevate your
-								home&apos;s potential—without the stress, delay, or confusion.
+								At Cruz Remodeling, we transform spaces with precision, passion,
+								and purpose. From kitchens to living rooms, we enhance the beauty,
+								functionality, and value of your home with clear communication,
+								quality craftsmanship, and dedicated service.
 							</p>
 
 							<div className="md:flex justify-center lg:justify-start gap-4">
