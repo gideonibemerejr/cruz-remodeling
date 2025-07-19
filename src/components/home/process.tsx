@@ -70,13 +70,13 @@ const Process = () => {
 						>
 							<h4 className="text-primary text-5xl-1 font-bold">Step 2</h4>
 							<p className="text-base font-medium text-[#C2D6C9]">
-								Understanding your lifestyle and design goals.
+								Creating detailed plans and project specifications.
 							</p>
 							<h4 className="xl:text-[28px] text-white">Design & Plan</h4>
 							<p className="text-[#C2D6C9]">
-								After we understand your vision, we translate it into a detailed
-								design and plan. You&apos;ll know exactly what to expect before
-								we begin building.
+								After we understand your vision and design goals, we translate
+								it into a detailed, executable plan. You&apos;ll know exactly
+								what to expect before we begin building.
 							</p>
 						</div>
 					</div>
@@ -111,7 +111,8 @@ const Process = () => {
 							<h4 className="xl:text-[28px] text-white">Build & Transform</h4>
 							<p className="text-[#C2D6C9]">
 								Once approved, we bring your plan to life with expert
-								craftsmanship and minimal disruption to your daily life.
+								craftsmanship, continuous communication, and minimal disruption
+								to your daily life.
 							</p>
 						</div>
 					</div>

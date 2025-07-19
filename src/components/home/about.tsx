@@ -44,7 +44,8 @@ const About = () => {
 									15+ Years of Experience
 								</h4>
 								<p className="card_text">
-									Proven track record in home transformation.
+									Successfully completed a large portfolio remodeling projects
+									across Texas.
 								</p>
 							</div>
 
@@ -53,9 +54,9 @@ const About = () => {
 								data-aos="fade-up"
 								data-aos-delay="600"
 							>
-								<h4 className="text-base xl:text-lg">100% Project On-Time</h4>
+								<h4 className="text-base xl:text-lg">Reliable & Punctual</h4>
 								<p className="card_text">
-									Committed to delivering projects on time.
+									Committed to delivering projects on schedule.
 								</p>
 							</div>
 
@@ -64,11 +65,9 @@ const About = () => {
 								data-aos="fade-up"
 								data-aos-delay="400"
 							>
-								<h4 className="text-base xl:text-lg">
-									Design-First Philosophy
-								</h4>
+								<h4 className="text-base xl:text-lg">Accurate Estimates</h4>
 								<p className="card_text">
-									Creating spaces aesthetics with functionality.
+									Transparent pricing with no hidden costs.
 								</p>
 							</div>
 
@@ -77,9 +76,10 @@ const About = () => {
 								data-aos="fade-up"
 								data-aos-delay="600"
 							>
-								<h4 className="text-base xl:text-lg">On-Time Delivery</h4>
+								<h4 className="text-base xl:text-lg">Personalized Service</h4>
 								<p className="card_text">
-									Reliable execution without delays or setbacks.
+									Flexible scheduling, direct communication, and personalized
+									attention.
 								</p>
 							</div>
 						</div>

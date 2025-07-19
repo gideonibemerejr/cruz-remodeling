@@ -22,9 +22,8 @@ const Services = () => {
 					</h2>
 					<p data-aos="fade-up" data-aos-delay="800">
 						From quick upgrades to complete renovations, we deliver seamless
-						remodeling solutions tailored for modern homeowners. Our team
-						handles everything from design to delivery—with craftsmanship and
-						care.
+						remodeling solutions tailored for any homeowners. Our team handles
+						everything from design to execution with craftsmanship and care.
 					</p>
 				</div>
 
@@ -40,7 +39,10 @@ const Services = () => {
 							className="max-w-[76px] max-h-[66px]"
 						/>
 						<h4>Cabinet Installation</h4>
-						<p>Custom cabinetry crafted to maximize style and wide storage.</p>
+						<p>
+							Custom cabinetry crafted to refresh your space and maximize
+							storage.
+						</p>
 					</div>
 
 					<div
@@ -70,7 +72,35 @@ const Services = () => {
 							className="max-w-[76px] max-h-[66px]"
 						/>
 						<h4>Bathroom Makeovers</h4>
-						<p>Spa-like aesthetics and smarter layouts for ultimate comfort.</p>
+						<p>Spa-like aesthetics and modern layouts for ultimate comfort.</p>
+					</div>
+
+					<div
+						className="card p-7 2xl:p-9 bg-light-blue rounded space-y-4"
+						data-aos="fade-up"
+						data-aos-delay="1000"
+					>
+						<Image
+							src={LightIcon}
+							alt="Light icon"
+							className="max-w-[76px] max-h-[66px]"
+						/>
+						<h4>Lighting Upgrade</h4>
+						<p>Bright ideas to enhance ambiance and elegance.</p>
+					</div>
+
+					<div
+						className="card p-7 2xl:p-9 bg-light-blue rounded space-y-4"
+						data-aos="fade-up"
+						data-aos-delay="1200"
+					>
+						<Image
+							src={FlooringIcon}
+							alt="Flooring icon"
+							className="max-w-[76px] max-h-[66px]"
+						/>
+						<h4>Flooring Replacement</h4>
+						<p>Durable materials and professional finishes for every room.</p>
 					</div>
 
 					<div
@@ -85,38 +115,8 @@ const Services = () => {
 						/>
 						<h4>Complete Home Overhaul</h4>
 						<p>
-							One team. One vision. Your dream home—rebuilt from the inside out.
-						</p>
-					</div>
-
-					<div
-						className="card p-7 2xl:p-9 bg-light-blue rounded space-y-4"
-						data-aos="fade-up"
-						data-aos-delay="1200"
-					>
-						<Image
-							src={LightIcon}
-							alt="Light icon"
-							className="max-w-[76px] max-h-[66px]"
-						/>
-						<h4>Lighting Upgrade</h4>
-						<p>Bright ideas for ambiance, energy efficiency, and elegance.</p>
-					</div>
-
-					<div
-						className="card p-7 2xl:p-9 bg-light-blue rounded space-y-4"
-						data-aos="fade-up"
-						data-aos-delay="1000"
-					>
-						<Image
-							src={FlooringIcon}
-							alt="Flooring icon"
-							className="max-w-[76px] max-h-[66px]"
-						/>
-						<h4>Flooring Replacement</h4>
-						<p>
-							With the durable materials and aesthetic professional finishes for
-							every room.
+							Your team. Your vision. Your dream home—rebuilt from the inside
+							out.
 						</p>
 					</div>
 				</div>

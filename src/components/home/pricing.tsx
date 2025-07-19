@@ -7,7 +7,7 @@ const plans = [
 	{
 		title: "Custom Remodeling Quote",
 		desc: "Every home is unique, and so is every remodeling project. Get a personalized quote tailored to your specific needs, budget, and vision.",
-		price: "Free Consultation",
+		price: "Consultation",
 		delay: 400,
 		features: [
 			"Comprehensive Home Assessment & Consultation",
