@@ -101,7 +101,7 @@
 	}
 
 	.subtitle {
-		@apply text-sm md:text-sm font-bold text-secondary rounded-full border px-5 py-2 inline-flex items-center justify-center border-[#C2D6C9]/20 mb-2 leading-[1.1] font-secondary;
+		@apply text-sm md:text-sm font-bold text-secondary capitalize rounded-full border px-5 py-2 inline-flex items-center justify-center border-[#C2D6C9]/20 mb-2 leading-[1.1] font-secondary;
 	}
 
 	.btn {
@@ -122,9 +122,14 @@
 		@apply text-center md:max-w-[85%] lg:max-w-[75%] xl:max-w-[70%] mx-auto space-y-4 mb-10;
 	}
 
-	/* Form */
+	/* Form. Visible focus and AA placeholder contrast are accessibility
+	   requirements (Pass 02); keep them if restyling. */
 	.form-control {
-		@apply border-b border-[#C2D6C9]/60 bg-transparent text-neutral font-secondary font-normal text-xl w-full py-3 focus:outline-none placeholder:text-neutral/70;
+		@apply border-b border-[#C2D6C9]/60 bg-transparent text-neutral font-secondary font-normal text-xl w-full py-3 placeholder:text-neutral focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary focus-visible:border-secondary;
+	}
+	a:focus-visible,
+	button:focus-visible {
+		@apply outline-2 outline-offset-2 outline-primary;
 	}
 
 	/* Card text */

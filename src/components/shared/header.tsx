@@ -4,6 +4,7 @@ import React, { useEffect, useCallback } from "react";
 // import Image from "next/image";
 import Link from "next/link";
 // import logo from "@/assets/images/logo/logo.png";
+import ContactLink from "@/components/shared/contact-link";
 
 const Header = () => {
 	const handleResize = useCallback(() => {
@@ -161,7 +162,7 @@ const Header = () => {
 				<div className="mr-auto flex justify-between items-center gap-3 lg:gap-6">
 					<div className="flex items-center justify-between gap-4 lg:gap-8 flex-wrap w-full container">
 						<div className="md:mr-5 text-white">
-							<Link href="/">Cruz Remodeling</Link>
+							<Link href="/">Cruz Remodeling Painting &amp; More</Link>
 						</div>
 						<div
 							className="hidden lg:flex space-x-2 mr-auto"
@@ -186,17 +187,26 @@ const Header = () => {
 								Contact us
 							</Link>
 						</div>
-						<div className="hidden md:block ml-auto">
+						<div className="ml-auto flex items-center gap-3">
+							<ContactLink
+								kind="call"
+								location="header"
+								className="nav_link !text-white whitespace-nowrap"
+							>
+								Call 281-727-8247
+							</ContactLink>
 							<Link
 								href="#contact"
-								className="group no-animation btn font-medium !font-secondary !px-6 py-2 !bg-white hover:!bg-primary !text-secondary border border-[#C2D6C9]/10"
+								className="group no-animation btn font-medium !font-secondary !px-6 py-2 !bg-white hover:!bg-primary !text-secondary border border-[#C2D6C9]/10 hidden md:inline-flex"
 							>
 								<span className="relative z-10">Contact us</span>
 							</Link>
 						</div>
 						<button
 							id="mobile-menu-btn"
-							className="text-primary border-primary bg-transparent focus:outline-none transition-all duration-500 lg:hidden"
+							aria-label="Open navigation menu"
+							aria-controls="mobile-menu"
+							className="text-primary border-primary bg-transparent transition-all duration-500 lg:hidden"
 						>
 							<svg
 								className="h-6 w-6"
@@ -220,7 +230,8 @@ const Header = () => {
 					<div className="flex justify-end items-center">
 						<button
 							id="close-drawer-btn"
-							className="text-white focus:outline-none border border-secondary rounded"
+							aria-label="Close navigation menu"
+							className="text-white border border-secondary rounded"
 						>
 							<svg
 								className="h-6 w-6"

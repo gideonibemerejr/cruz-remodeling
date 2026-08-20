@@ -14,9 +14,9 @@ const Services = () => {
 		<section id="services">
 			<div className="container">
 				<div className="section_header overflow-hidden">
-					<h5 className="subtitle" data-aos="fade-down" data-aos-delay="400">
+					<p className="subtitle" data-aos="fade-down" data-aos-delay="400">
 						Full-Service Home Remodeling
-					</h5>
+					</p>
 					<h2 className="title animateText !normal-case">
 						Built to Fit Every Space and Lifestyle
 					</h2>
@@ -82,11 +82,11 @@ const Services = () => {
 					>
 						<Image
 							src={LightIcon}
-							alt="Light icon"
+							alt="Paint icon"
 							className="max-w-[76px] max-h-[66px]"
 						/>
-						<h4>Lighting Upgrade</h4>
-						<p>Bright ideas to enhance ambiance and elegance.</p>
+						<h4>Interior &amp; Exterior Painting</h4>
+						<p>Fresh, clean finishes for every room, and outside too.</p>
 					</div>
 
 					<div
@@ -133,15 +133,14 @@ const Services = () => {
 							Indoor Remodeling
 						</h3>
 						<ul className="space-y-3 text-lg text-neutral">
-							<li>• Painting (Interior & Exterior)</li>
-							<li>• Sheetrock & Drywall</li>
-							<li>• Flooring Installation</li>
+							<li>• Interior Painting</li>
+							<li>• Sheetrock</li>
+							<li>• Flooring</li>
 							<li>• Kitchen Remodeling</li>
+							<li>• Bathroom Remodeling</li>
 							<li>• Bedroom Remodeling</li>
-							<li>• Carpentry & Woodwork</li>
-							<li>• Electrical Upgrades</li>
-							<li>• Plumbing Services</li>
-							<li>• Basement Finishing</li>
+							<li>• Carpentry &amp; Woodwork</li>
+							<li>• Related Remodeling</li>
 						</ul>
 					</div>
 
@@ -155,16 +154,14 @@ const Services = () => {
 							Outdoor Remodeling
 						</h3>
 						<ul className="space-y-3 text-lg text-neutral">
-							<li>• Siding Installation</li>
+							<li>• Siding</li>
 							<li>• Exterior Painting</li>
 							<li>• Power Washing</li>
-							<li>• Patio Construction</li>
-							<li>• Porch & Deck Building</li>
-							<li>• Fence Installation</li>
-							<li>• Gazebo Construction</li>
-							<li>• Roofing & Gutters</li>
-							<li>• Landscaping</li>
-							<li>• Outdoor Lighting</li>
+							<li>• Patios</li>
+							<li>• Porches</li>
+							<li>• Fences</li>
+							<li>• Gazebos</li>
+							<li>• Related Remodeling</li>
 						</ul>
 					</div>
 				</div>

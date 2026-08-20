@@ -1,11 +1,17 @@
 "use client";
-import React from "react";
+import React, { useEffect } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { GoogleReCaptchaProvider } from "react-google-recaptcha-v3";
+import { captureFirstTouch } from "@/lib/attribution";
 
 const queryClient = new QueryClient();
 
 const Providers = ({ children }: { children: React.ReactNode }) => {
+	// Freeze first-touch acquisition on the first page load of the local form
+	// lifecycle (dossier section 13).
+	useEffect(() => {
+		captureFirstTouch();
+	}, []);
 	return (
 		<QueryClientProvider client={queryClient}>
 			<GoogleReCaptchaProvider

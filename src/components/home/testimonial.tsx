@@ -36,9 +36,9 @@ const Testimonial = () => {
 		<section id="testimonial">
 			<div className="container">
 				<div className="section_header overflow-hidden">
-					<h5 className="subtitle" data-aos="fade-down" data-aos-delay="400">
+					<p className="subtitle" data-aos="fade-down" data-aos-delay="400">
 						What Our Clients Say
-					</h5>
+					</p>
 					<h2 className="title animateText !normal-case">
 						Trusted by Homeowners
 					</h2>

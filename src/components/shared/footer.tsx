@@ -1,5 +1,8 @@
 "use client";
 
+import ContactLink from "@/components/shared/contact-link";
+import { BUSINESS, MAILTO_HREF } from "@/lib/business";
+
 const Footer = () => {
 	return (
 		<footer className="bg-footer pt-20 flex flex-col min-h-[300px]">
@@ -12,11 +15,11 @@ const Footer = () => {
 							data-aos="fade-up"
 							data-aos-delay="400"
 						>
-							Cruz Remodeling
+							Cruz Remodeling Painting &amp; More
 						</h2>
+						<p className="text-[#C2D6C9] mb-6">{BUSINESS.slogan}</p>
 						<p className="text-[#C2D6C9] mb-6">
-							Transforming homes with precision, passion, and purpose. We
-							deliver exceptional remodeling services that exceed expectations.
+							Serving {BUSINESS.serviceAreas.join(", ")}.
 						</p>
 					</div>
 
@@ -32,13 +35,13 @@ const Footer = () => {
 									<a href="#services">Bathroom Remodeling</a>
 								</li>
 								<li>
-									<a href="#services">Living Room Design</a>
+									<a href="#services">Painting</a>
 								</li>
 								<li>
-									<a href="#services">Complete Home Overhaul</a>
+									<a href="#services">Flooring</a>
 								</li>
 								<li>
-									<a href="#services">Cabinet Installation</a>
+									<a href="#services">Outdoor Remodeling</a>
 								</li>
 							</ul>
 						</div>
@@ -71,15 +74,20 @@ const Footer = () => {
 							<h4>Contact</h4>
 							<ul>
 								<li>
-									<a href="tel:+1234567890">+1 (234) 567-890</a>
+									<ContactLink kind="call" location="footer">
+										Call {BUSINESS.phoneDisplay}
+									</ContactLink>
 								</li>
 								<li>
-									<a href="mailto:info@cruzremodeling.com">
-										info@cruzremodeling.com
-									</a>
+									<ContactLink kind="text" location="footer">
+										Text {BUSINESS.phoneDisplay}
+									</ContactLink>
 								</li>
 								<li>
-									<a href="#contact">Get Free Quote</a>
+									<a href={MAILTO_HREF}>{BUSINESS.emailPublic}</a>
+								</li>
+								<li>
+									<a href="#contact">Request a Quote</a>
 								</li>
 							</ul>
 						</div>
@@ -93,18 +101,11 @@ const Footer = () => {
 				style={{ marginTop: "3rem" }}
 			>
 				<div className="grid grid-cols-12 gap-4 p-4 xl:py-4 copyright">
-					<div className="col-span-12 md:col-span-6 text-center md:text-left">
-						<p>&copy; 2024 Cruz Remodeling. All rights reserved.</p>
-					</div>
-					<div className="col-span-12 md:col-span-6">
-						<ul className="flex flex-wrap gap-4 justify-center md:justify-end">
-							<li>
-								<a href="#">Privacy Policy</a>
-							</li>
-							<li>
-								<a href="#">Terms of Service</a>
-							</li>
-						</ul>
+					<div className="col-span-12 text-center md:text-left">
+						<p>
+							&copy; {new Date().getFullYear()} {BUSINESS.publicName}. All
+							rights reserved.
+						</p>
 					</div>
 				</div>
 			</div>

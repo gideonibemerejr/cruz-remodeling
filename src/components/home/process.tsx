@@ -12,13 +12,13 @@ const Process = () => {
 		<section className="bg-secondary py-20">
 			<div className="container">
 				<div className="section_header overflow-hidden mb-16">
-					<h5
+					<p
 						className="subtitle text-primary"
 						data-aos="fade-down"
 						data-aos-delay="400"
 					>
 						Our Simple Process
-					</h5>
+					</p>
 					<h2 className="title animateText !normal-case text-white">
 						Remodeling Made Easy in 4 Steps
 					</h2>

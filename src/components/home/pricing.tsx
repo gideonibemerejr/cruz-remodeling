@@ -6,15 +6,15 @@ import { FaAngleRight } from "react-icons/fa6";
 const plans = [
 	{
 		title: "Custom Remodeling Quote",
-		desc: "Every home is unique, and so is every remodeling project. Get a personalized quote tailored to your specific needs, budget, and vision.",
-		price: "Consultation",
+		desc: "Every home is unique, and so is every remodeling project. Tell us about yours and we'll prepare a quote tailored to your specific needs and vision.",
+		price: "Custom Quote",
 		delay: 400,
 		features: [
 			"Comprehensive Home Assessment & Consultation",
 			"Custom Design & Material Recommendations",
-			"Detailed Project Timeline & Planning",
-			"Quality Guarantee & Post-Project Support",
-			"Flexible Payment Options Available",
+			"Detailed Project Planning",
+			"Indoor & Outdoor Remodeling Projects",
+			"Direct Communication with the Team",
 		],
 	},
 ];
@@ -24,16 +24,16 @@ const Pricing = () => {
 		<section id="pricing">
 			<div className="container">
 				<div className="section_header overflow-hidden">
-					<h5 className="subtitle" data-aos="fade-down" data-aos-delay="400">
-						Transparent Pricing
-					</h5>
+					<p className="subtitle" data-aos="fade-down" data-aos-delay="400">
+						Custom Quotes
+					</p>
 					<h2 className="title animateText !normal-case">
-						Quality Remodeling at Fair Prices
+						Every Project Gets a Custom Quote
 					</h2>
 					<p data-aos="fade-up" data-aos-delay="800">
-						We believe in honest, upfront pricing with no hidden costs. Every
-						project receives a detailed, custom quote based on your specific
-						requirements and vision.
+						Every project receives a detailed, custom quote based on your
+						specific requirements and vision. Reach out and we&apos;ll talk
+						through the details together.
 					</p>
 				</div>
 

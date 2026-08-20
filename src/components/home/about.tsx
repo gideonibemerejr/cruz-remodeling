@@ -16,22 +16,22 @@ const About = () => {
 					{/* Left Content */}
 					<div className="space-y-5">
 						<div>
-							<h5
+							<p
 								className="subtitle"
 								data-aos="fade-down"
 								data-aos-delay="400"
 							>
 								Who we are
-							</h5>
+							</p>
 							<h2 className="title animateText !normal-case">
 								Home Remodeling That Feels Personal
 							</h2>
 						</div>
 
 						<p data-aos="fade-up" data-aos-delay="600">
-							Cruz Remodeling isn&apos;t just another contractor—we&apos;re your
-							home improvement partner. With over a 15 years of experience, we
-							deliver stunning spaces with care and precision.
+							Cruz Remodeling Painting &amp; More isn&apos;t just another
+							contractor—we&apos;re your home improvement partner. We deliver
+							stunning spaces with care and precision, indoors and out.
 						</p>
 
 						<div className="grid md:grid-cols-2 gap-6">
@@ -41,11 +41,11 @@ const About = () => {
 								data-aos-delay="400"
 							>
 								<h4 className="text-base xl:text-lg">
-									15+ Years of Experience
+									Indoor &amp; Outdoor Remodeling
 								</h4>
 								<p className="card_text">
-									Successfully completed a large portfolio remodeling projects
-									across Texas.
+									From painting, sheetrock, and flooring to siding, patios,
+									porches, and fences.
 								</p>
 							</div>
 
@@ -54,9 +54,10 @@ const About = () => {
 								data-aos="fade-up"
 								data-aos-delay="600"
 							>
-								<h4 className="text-base xl:text-lg">Reliable & Punctual</h4>
+								<h4 className="text-base xl:text-lg">Residential Focus</h4>
 								<p className="card_text">
-									Committed to delivering projects on schedule.
+									Residential remodeling is what we do—kitchens, bathrooms,
+									bedrooms, and more.
 								</p>
 							</div>
 
@@ -65,9 +66,10 @@ const About = () => {
 								data-aos="fade-up"
 								data-aos-delay="400"
 							>
-								<h4 className="text-base xl:text-lg">Accurate Estimates</h4>
+								<h4 className="text-base xl:text-lg">Serving Greater Houston</h4>
 								<p className="card_text">
-									Transparent pricing with no hidden costs.
+									Houston, Galveston, College Station, Katy, Sugar Land, and
+									surrounding communities.
 								</p>
 							</div>
 
@@ -78,8 +80,8 @@ const About = () => {
 							>
 								<h4 className="text-base xl:text-lg">Personalized Service</h4>
 								<p className="card_text">
-									Flexible scheduling, direct communication, and personalized
-									attention.
+									Direct communication and personalized attention on every
+									project.
 								</p>
 							</div>
 						</div>

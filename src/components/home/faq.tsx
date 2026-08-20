@@ -10,7 +10,7 @@ const faqData: FAQItem[] = [
 	{
 		question: "How long does a typical home remodeling project take?",
 		answer:
-			"The duration depends on the size and complexity of remodel. Minor renovations may take 1-2 weeks, while full home makeovers can take 4-6 weeks.",
+			"It depends on the size and complexity of the remodel. When we discuss your project, we'll walk through what's involved and what to expect for your specific home.",
 	},
 	{
 		question: "Do I need to move out during the remodeling process?",
@@ -18,9 +18,9 @@ const faqData: FAQItem[] = [
 			"Depending on the project size, some clients stay in their home during minor work, but for larger renovations, temporary relocation is often recommended.",
 	},
 	{
-		question: "Are materials included in the pricing?",
+		question: "Are materials included in the quote?",
 		answer:
-			"Yes, most packages include materials. We provide a detailed breakdown of costs before the project begins.",
+			"Every project gets a custom quote. We'll discuss materials and provide a detailed breakdown with you before any work begins.",
 	},
 	{
 		question: "Will I be involved in the design decisions?",
@@ -35,7 +35,7 @@ const faqData: FAQItem[] = [
 	{
 		question: "How do I get started with Cruz Remodeling?",
 		answer:
-			"Simply contact us through our form or phone. We'll schedule a consultation to discuss your goals and create a plan.",
+			"Simply contact us through our form, or call or text 281-727-8247. We'll schedule a consultation to discuss your goals and create a plan.",
 	},
 ];
 
@@ -50,9 +50,9 @@ const FAQ = () => {
 		<section>
 			<div className="container">
 				<div className="section_header overflow-hidden">
-					<h5 className="subtitle" data-aos="fade-down" data-aos-delay="400">
+					<p className="subtitle" data-aos="fade-down" data-aos-delay="400">
 						Frequently Asked Questions
-					</h5>
+					</p>
 					<h2 className="title animateText !normal-case">
 						Everything You Need to Know
 					</h2>

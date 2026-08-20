@@ -20,13 +20,13 @@ const Hero = () => {
 					{/* Left content */}
 					<div className="col-span-12 lg:col-span-6">
 						<div className="space-y-6 text-center lg:text-left">
-							<h5
+							<p
 								className="subtitle !text-primary !border-[#C2D6C9]/10"
 								data-aos="fade-down"
 								data-aos-delay="400"
 							>
 								We believe in good, honest work
-							</h5>
+							</p>
 
 							<h1 className="title text-white text-center lg:text-left animateText !normal-case text-4xl md:text-6xl lg:text-5xl 2xl:text-[76px]">
 								Making Your Vision a Reality
