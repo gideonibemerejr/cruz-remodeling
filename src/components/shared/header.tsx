@@ -9,7 +9,7 @@ import ContactLink from "@/components/shared/contact-link";
 const Header = () => {
 	const handleResize = useCallback(() => {
 		const mobileMenu = document.getElementById("mobile-menu");
-		if (window.innerWidth >= 1024) {
+		if (window.innerWidth >= 1280) {
 			mobileMenu?.classList.remove("show");
 			mobileMenu?.classList.add("hidden");
 			document.body.style.overflow = "";
@@ -165,7 +165,7 @@ const Header = () => {
 							<Link href="/">Cruz Remodeling Painting &amp; More</Link>
 						</div>
 						<div
-							className="hidden lg:flex space-x-2 mr-auto"
+							className="hidden xl:flex space-x-2 mr-auto"
 							id="nav_link_wrapper"
 						>
 							<Link href="#hero" className="nav_link nav_link_Small">
@@ -187,7 +187,7 @@ const Header = () => {
 								Contact us
 							</Link>
 						</div>
-						<div className="ml-auto flex items-center gap-3">
+						<div className="ml-auto hidden md:flex items-center gap-3">
 							<ContactLink
 								kind="call"
 								location="header"
@@ -206,7 +206,7 @@ const Header = () => {
 							id="mobile-menu-btn"
 							aria-label="Open navigation menu"
 							aria-controls="mobile-menu"
-							className="text-primary border-primary bg-transparent transition-all duration-500 lg:hidden"
+							className="text-primary border-primary bg-transparent transition-all duration-500 xl:hidden"
 						>
 							<svg
 								className="h-6 w-6"
@@ -226,7 +226,7 @@ const Header = () => {
 				</div>
 			</nav>
 			<div id="mobile-menu" className="hidden bg-secondary z-50">
-				<div className="block lg:hidden p-6 pt-4 w-full">
+				<div className="block xl:hidden p-6 pt-4 w-full">
 					<div className="flex justify-end items-center">
 						<button
 							id="close-drawer-btn"
