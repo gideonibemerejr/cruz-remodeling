@@ -8,6 +8,8 @@ import Pricing from "@/components/home/pricing";
 import Process from "@/components/home/process";
 import Services from "@/components/home/services";
 
+// Historical Pass 02 presentation. Pass 03 establishes the replacement site's
+// content foundation without migrating these sections into Sanity.
 export default function Home() {
 	return (
 		<>

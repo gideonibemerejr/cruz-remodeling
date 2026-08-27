@@ -3,17 +3,6 @@ import "@/assets/css/global.css";
 import "swiper/css";
 import localFont from "next/font/local";
 import { Inter } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import Footer from "@/components/shared/footer";
-import Header from "@/components/shared/header";
-import SmoothScroll from "@/components/shared/lenis";
-import Preloader from "@/components/shared/preloader";
-import AOSInit from "@/components/shared/aos-init";
-import ScrollButton from "@/components/shared/scroll-button";
-
-import ButtonExpand from "@/components/shared/button-expand";
-import Providers from "@/components/shared/providers";
 import { SITE_URL, BUSINESS } from "@/lib/business";
 
 const calSans = localFont({
@@ -61,18 +50,7 @@ export default function RootLayout({
 				className={`${inter.variable} ${calSans.variable} antialiased`}
 				suppressHydrationWarning={true}
 			>
-				<Providers>
-					<Preloader />
-					<Header />
-					<SmoothScroll />
-					<AOSInit />
-					<ButtonExpand />
-					<main>{children}</main>
-					<ScrollButton />
-					<Footer />
-				</Providers>
-				<Analytics />
-				<SpeedInsights />
+				{children}
 			</body>
 		</html>
 	);
