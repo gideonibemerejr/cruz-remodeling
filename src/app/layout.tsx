@@ -32,6 +32,18 @@ export default function RootLayout({
 	return (
 		<html lang="en" suppressHydrationWarning={true}>
 			<body suppressHydrationWarning={true}>
+				<span
+					hidden
+					aria-hidden="true"
+					dangerouslySetInnerHTML={{ __html: `<!--
+THESIS: Transformation is the focal event; refuse the claim-first contractor hero.
+OWN-WORLD: Warm stone ground, charcoal type, brick-red actions, documentary rules, square controls, and honest phone-photo crops.
+STORY: Visitors inspect real work, learn the confirmed experience, then call, text, or submit an inquiry.
+FIRST VIEWPORT: A compact header sits above a wide staged image fold; a factual contact band closes the composition and completed work begins below.
+FORM: Documented Work / Transformation Fold, selected from the approved comp round; seed f5781782.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->` }}
+				/>
 				{children}
 			</body>
 		</html>

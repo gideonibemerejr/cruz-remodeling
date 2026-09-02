@@ -158,40 +158,27 @@ const Contact = () => {
 	const busy = isSubmitting || isPending;
 
 	return (
-		<section id="inquiry" aria-labelledby="inquiry-heading">
+		<section id="inquiry" className="inquiry-section" aria-labelledby="inquiry-heading">
 			<div className="container">
-				<div className="section_header overflow-hidden">
-					<p className="subtitle" data-aos="fade-down" data-aos-delay="400">
-						Get In Touch
-					</p>
+				<div className="section_header inquiry-header">
 					<h2 id="inquiry-heading" className="title">
-						Ready to Start Your Project?
+						Tell us about your project.
 					</h2>
-					<p data-aos="fade-up" data-aos-delay="800">
-						Tell us about your project and we&apos;ll get back to you. Prefer to
-						talk now? Call or text us directly.
+					<p>
+						Write first if that works better. Cruz personally reviews project
+						inquiries; calling or texting remains the fastest way to connect.
 					</p>
-					<div className="flex flex-wrap gap-4 justify-center">
-						<ContactLink kind="call" location="contact" className="btn group">
-							<span className="relative z-10">Call 281-727-8247</span>
-							<span className="btn_expand">
-								<span className="btn_icon">
-									<span aria-hidden="true">→</span>
-								</span>
-							</span>
+					<div className="inquiry-direct-actions">
+						<ContactLink kind="call" location="contact" className="direct-contact-link">
+							Call 281-727-8247 <span aria-hidden="true">↗</span>
 						</ContactLink>
-						<ContactLink kind="text" location="contact" className="btn group">
-							<span className="relative z-10">Text 281-727-8247</span>
-							<span className="btn_expand">
-								<span className="btn_icon">
-									<span aria-hidden="true">→</span>
-								</span>
-							</span>
+						<ContactLink kind="text" location="contact" className="direct-contact-link">
+							Text Cruz <span aria-hidden="true">↗</span>
 						</ContactLink>
 					</div>
 				</div>
 
-				<div className="max-w-full md:max-w-[85%] xl:max-w-3/4 mx-auto p-6 lg:p-10 bg-light-blue rounded">
+				<div className="inquiry-form-shell">
 					{submitState.kind === "accepted" ? (
 						<div role="status" className="text-center space-y-4 py-8">
 							<h3 className="text-secondary text-2xl font-primary font-bold">
@@ -218,10 +205,9 @@ const Contact = () => {
 						<form
 							noValidate
 							className="space-y-8"
+							aria-busy={busy}
 							onSubmit={handleSubmit(onSubmit)}
 							onChange={onFirstMeaningfulChange}
-							data-aos="fade-up"
-							data-aos-delay="400"
 						>
 							{/* Name inputs */}
 							<div className="grid grid-cols-1 gap-8 sm:grid-cols-6">
@@ -292,6 +278,7 @@ const Contact = () => {
 									<input
 										id="inquiry-email"
 										type="email"
+										spellCheck={false}
 										autoComplete="email"
 										maxLength={254}
 										aria-invalid={errors.email ? "true" : undefined}
@@ -315,6 +302,7 @@ const Contact = () => {
 									<input
 										id="inquiry-phone"
 										type="tel"
+										inputMode="tel"
 										autoComplete="tel"
 										maxLength={32}
 										aria-invalid={errors.phone ? "true" : undefined}
@@ -473,7 +461,7 @@ const Contact = () => {
 										errors.message ? "inquiry-message-error" : undefined
 									}
 									className="form-control"
-									placeholder="Tell us about your project vision, specific requirements, or any questions you have..."
+									placeholder="Tell us about your project vision, specific requirements, or any questions you have…"
 									{...register("message")}
 								></textarea>
 								{errors.message && (
@@ -520,22 +508,16 @@ const Contact = () => {
 							</div>
 
 							{/* Submit */}
-							<div className="text-center">
+							<div className="form-submit-row">
 								<button
 									type="submit"
 									disabled={busy}
-									className={`btn group relative ${
+									className={`submit-button ${
 										busy ? "opacity-50 cursor-not-allowed" : ""
 									}`}
 								>
-									<span className="relative z-10">
-										{busy ? "Sending..." : "Send Message"}
-									</span>
-									<span className="btn_expand">
-										<span className="btn_icon">
-											<span aria-hidden="true">→</span>
-										</span>
-									</span>
+									{busy ? "Sending…" : "Send project inquiry"}
+									<span aria-hidden="true">→</span>
 								</button>
 							</div>
 						</form>

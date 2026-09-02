@@ -8,7 +8,15 @@ export type CmsImage = {
 
 export type SeoData = { title?: string; description?: string; noIndex?: boolean; sharingImage?: CmsImage };
 export type Service = { _id: string; name: string; slug?: string; summary?: string; image?: CmsImage };
-export type ProjectSummary = { _id: string; title: string; slug: string; summary?: string; coverImage?: CmsImage; services?: Pick<Service, "_id" | "name">[] };
+export type ProjectSummary = {
+	_id: string;
+	title: string;
+	slug: string;
+	summary?: string;
+	coverImage?: CmsImage;
+	services?: Pick<Service, "_id" | "name">[];
+	beforeAfterPairs?: BeforeAfterPair[];
+};
 export type BeforeAfterPair = { _key: string; beforeImage: CmsImage; afterImage: CmsImage; caption?: string };
 export type Project = ProjectSummary & { images?: (CmsImage & { _key: string })[]; beforeAfterPairs?: BeforeAfterPair[]; seo?: SeoData };
 export type SiteSettings = { businessName: string; phone: string; email: string; experience: string; shortDescription?: string; seo?: SeoData };

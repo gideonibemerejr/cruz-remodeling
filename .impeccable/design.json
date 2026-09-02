@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-02T00:00:00-05:00",
+  "title": "Design System: Cruz Remodeling",
+  "extensions": {
+    "colorMeta": {
+      "ground": { "role": "neutral", "displayName": "Warm Ground", "canonical": "#eeeae1", "tonalRamp": ["#28251f", "#48433a", "#696257", "#8b8376", "#afa79b", "#d1cbc1", "#eeeae1", "#faf8f3"] },
+      "paper": { "role": "neutral", "displayName": "Clean Paper", "canonical": "#faf8f3", "tonalRamp": ["#292721", "#4a473e", "#6c685d", "#8f8a7e", "#b3afa4", "#d5d1c8", "#eeeae1", "#faf8f3"] },
+      "ink": { "role": "neutral", "displayName": "Near-Black Ink", "canonical": "#171817", "tonalRamp": ["#171817", "#30312f", "#4c4d4a", "#696a66", "#898a85", "#aaaba5", "#d0d0cb", "#f1f1ed"] },
+      "muted-ink": { "role": "neutral", "displayName": "Weathered Ink", "canonical": "#67645e", "tonalRamp": ["#24221e", "#403d37", "#5d5952", "#79756d", "#98938a", "#b8b3aa", "#d8d4cc", "#f5f2ec"] },
+      "rule": { "role": "neutral", "displayName": "Plaster Rule", "canonical": "#c8c1b4", "tonalRamp": ["#29251f", "#484239", "#686057", "#887f74", "#a9a095", "#c8c1b4", "#e2ddd5", "#f7f4ef"] },
+      "brick": { "role": "primary", "displayName": "Brick Action", "canonical": "#9b3e2a", "tonalRamp": ["#35140e", "#592116", "#783021", "#9b3e2a", "#b95b45", "#d4836f", "#eab4a5", "#f8e5df"] },
+      "brick-dark": { "role": "primary", "displayName": "Deep Brick", "canonical": "#783021", "tonalRamp": ["#2e110b", "#4e1d13", "#66281b", "#783021", "#a34834", "#c66d58", "#e29d8c", "#f5d9d0"] },
+      "image-placeholder": { "role": "neutral", "displayName": "Photo Placeholder", "canonical": "#d8d2c7", "tonalRamp": ["#292721", "#4a463e", "#6a665d", "#89857b", "#aaa59b", "#c8c3b9", "#e3dfd7", "#f7f5f1"] },
+      "dark-rule": { "role": "neutral", "displayName": "Dark Rule", "canonical": "#50504d", "tonalRamp": ["#191a18", "#30312f", "#50504d", "#71716d", "#94948f", "#b7b7b1", "#d8d8d2", "#f3f3ef"] },
+      "dark-muted": { "role": "neutral", "displayName": "Dark Field Muted", "canonical": "#bdb8ae", "tonalRamp": ["#28251f", "#464139", "#635e55", "#817b71", "#a09a90", "#bdb8ae", "#ddd9d1", "#f5f2ed"] },
+      "error": { "role": "primary", "displayName": "Field Error", "canonical": "#9f241f", "tonalRamp": ["#350a08", "#57110e", "#791a16", "#9f241f", "#be4740", "#da746d", "#eca9a4", "#f9dfdd"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Editorial Display", "purpose": "Short page, section, and project titles." },
+      "body": { "displayName": "Factual Body", "purpose": "Descriptions, captions, forms, and direct information." },
+      "label": { "displayName": "Evidence Label", "purpose": "Navigation, stage names, metadata, and factual bands." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "evidence-image", "value": "450ms cubic-bezier(.2,.7,.2,1)", "purpose": "Subtle image scale on evidence-link hover." },
+      { "name": "project-image", "value": "400ms ease", "purpose": "Subtle project-card image scale on hover." },
+      { "name": "reduced-motion", "value": "0.01ms", "purpose": "Effectively removes transitions and animations when reduced motion is requested." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "46rem" },
+      { "name": "navigation-collapse", "value": "62rem" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Inquiry Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The decisive brick-red action used to begin an inquiry.",
+      "html": "<a class=\"ds-primary-action\" href=\"#\">Tell us about your project <span aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-primary-action{display:inline-flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;border:0;border-radius:0;background:var(--brick,#9b3e2a);color:var(--paper,#faf8f3);font:700 .78rem/1.5 Arial,Helvetica,sans-serif;letter-spacing:.045em;text-decoration:none;transition:background 180ms ease}.ds-primary-action:hover{background:var(--brick-dark,#783021)}.ds-primary-action:focus-visible{outline:3px solid var(--brick,#9b3e2a);outline-offset:4px}"
+    },
+    {
+      "name": "Outlined Text Action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "A compact direct-contact action with a square one-pixel frame.",
+      "html": "<a class=\"ds-outline-action\" href=\"#\">Text Cruz</a>",
+      "css": ".ds-outline-action{display:inline-flex;align-items:center;padding:.78rem 1rem;border:1px solid var(--ink,#171817);border-radius:0;background:transparent;color:var(--ink,#171817);font:700 .78rem/1.5 Arial,Helvetica,sans-serif;letter-spacing:.035em;text-decoration:none}.ds-outline-action:hover{text-decoration:underline;text-underline-offset:.25em}.ds-outline-action:focus-visible{outline:3px solid var(--brick,#9b3e2a);outline-offset:4px}"
+    },
+    {
+      "name": "Inquiry Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A square, transparent field on the clean-paper inquiry surface.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-name\">First name</label><input class=\"ds-field\" id=\"ds-name\" placeholder=\"Enter your first name\">",
+      "css": ".ds-field-label{display:block;margin-bottom:.5rem;color:var(--ink,#171817);font:700 .82rem/1.5 Arial,Helvetica,sans-serif}.ds-field{width:100%;min-height:3.1rem;padding:.7rem .8rem;border:1px solid #9d978d;border-radius:0;background:transparent;color:var(--ink,#171817);font:400 1rem/1.5 Arial,Helvetica,sans-serif}.ds-field:focus{border-color:var(--brick,#9b3e2a);outline:2px solid var(--brick,#9b3e2a);outline-offset:1px}"
+    },
+    {
+      "name": "Editorial Navigation",
+      "kind": "nav",
+      "description": "Compact uppercase links used in the calm desktop header.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Example navigation\"><a href=\"#\">Work</a><a href=\"#\">Services</a><a href=\"#\">Inquiry</a></nav>",
+      "css": ".ds-nav{display:flex;gap:1.8rem;color:var(--ink,#171817);font:700 .76rem/1.5 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase}.ds-nav a{color:inherit;text-decoration:none}.ds-nav a:hover{text-decoration:underline;text-underline-offset:.35em}.ds-nav a:focus-visible{outline:3px solid var(--brick,#9b3e2a);outline-offset:4px}"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "description": "A flat image-led record with ruled editorial copy beneath.",
+      "html": "<article class=\"ds-project-card\"><div class=\"ds-project-image\" role=\"img\" aria-label=\"Project photograph placeholder\"></div><div class=\"ds-project-copy\"><h3>Completed project</h3><p>Verified project context appears here.</p></div></article>",
+      "css": ".ds-project-card{max-width:34rem;color:var(--ink,#171817)}.ds-project-image{aspect-ratio:4/3;background:var(--image-placeholder,#d8d2c7);overflow:hidden}.ds-project-copy{display:grid;grid-template-columns:minmax(11rem,.8fr) 1fr;gap:1.2rem;padding-top:1rem;border-top:1px solid var(--ink,#171817)}.ds-project-copy h3{margin:0;font:400 2rem/.95 \"Cal Sans\",\"Arial Narrow\",sans-serif;letter-spacing:-.025em}.ds-project-copy p{margin:0;color:var(--muted,#67645e);font:400 .9rem/1.5 Arial,Helvetica,sans-serif}"
+    },
+    {
+      "name": "Evidence Stage",
+      "kind": "custom",
+      "description": "The signature semantic frame for Before, After, or Completed project evidence.",
+      "html": "<figure class=\"ds-evidence\"><div class=\"ds-evidence-label\"><span>Completed</span><span aria-hidden=\"true\"></span></div><div class=\"ds-evidence-image\" role=\"img\" aria-label=\"Project photograph placeholder\"></div></figure>",
+      "css": ".ds-evidence{margin:0}.ds-evidence-label{display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem;color:var(--muted,#67645e);font:700 .68rem/1.5 Arial,Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase}.ds-evidence-label span:last-child{height:1px;flex:1;background:var(--line,#c8c1b4)}.ds-evidence-image{height:24rem;background:var(--image-placeholder,#d8d2c7)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Documented Work",
+    "overview": "Cruz Remodeling presents itself as a calm, factual project archive. The visual system gives mixed-quality phone photography dignity through scale, sequence, measured cropping, captions, and quiet editorial typography instead of disguising it with luxury styling or decorative effects.\n\nThe interface is spacious but practical: large display headlines establish confidence, thin rules organize evidence, and compact labels clarify what the visitor is seeing. Brick red is reserved for contact, focus, and decisive action. The public homepage and project details share this world; Studio and content-operations interfaces do not inherit it.",
+    "keyCharacteristics": [
+      "Real project imagery is the visual authority.",
+      "Warm paper neutrals and near-black ink create an archival, residential character.",
+      "Thin rules, square corners, and asymmetric grids provide structure without decoration.",
+      "Labels and captions distinguish verified stages and context.",
+      "Direct call, text, and inquiry actions remain obvious, especially on mobile."
+    ],
+    "rules": [
+      { "name": "The One Accent Rule", "body": "Brick red is the only chromatic interface accent and should remain scarce enough that contact and focus states are unmistakable.", "section": "colors" },
+      { "name": "The Plain Evidence Rule", "body": "Captions and metadata use the body face, never display type, so descriptive context reads as evidence rather than promotion.", "section": "typography" },
+      { "name": "The Sequence Before Symmetry Rule", "body": "Preserve the readable order and truth of photographs before optimizing for equal dimensions or a perfectly balanced grid.", "section": "layout" },
+      { "name": "The Flat Archive Rule", "body": "Never introduce drop shadows, glass effects, gradients, or simulated material layers to make project evidence feel more premium.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do let real project photographs carry the page, including imperfect or irregular documentation when it is truthful and useful.",
+      "Do use stage labels only when the relationship is verified; otherwise label imagery Completed or present it as a gallery.",
+      "Do keep weak or low-resolution images in smaller supporting roles and let stronger images earn larger moments.",
+      "Do use CMS hotspot data, natural ratios, measured crops, and concise captions to protect visible subject matter.",
+      "Do retain square forms, warm neutral fields, thin rules, and the single brick action accent across public project surfaces.",
+      "Do keep all information and actions understandable without hover or motion."
+    ],
+    "donts": [
+      "Don't imply that unrelated photographs form a matched transformation.",
+      "Don't invent locations, dates, scopes, claims, captions, or image meaning that has not been confirmed.",
+      "Don't force every photograph into one crop, ratio, or scale regardless of quality and orientation.",
+      "Don't introduce rounded cards, drop shadows, gradients, glass effects, decorative collage, simulated tape, handwriting, or scrapbook motifs.",
+      "Don't drift into generic luxury-contractor styling or claim-heavy marketing sections.",
+      "Don't apply this customer-facing visual world to Sanity Studio or content-operations UX."
+    ]
+  }
+}

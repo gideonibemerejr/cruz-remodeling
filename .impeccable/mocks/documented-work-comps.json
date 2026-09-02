@@ -1,0 +1,46 @@
+{
+  "title": "Choose the Documented Work composition",
+  "question": "The visual world is fixed. Choose the homepage composition that best turns irregular phone photography into trustworthy transformation evidence.",
+  "options": [
+    {
+      "id": "evidence-rail",
+      "label": "Evidence Rail",
+      "kicker": "COMPOSITION 01",
+      "lineage": "Documented Work — asymmetric editorial evidence wall",
+      "thesis": "One exceptional image earns scale while an ordered rail keeps ordinary phone photos useful and contextual.",
+      "palette": ["#F3F0E8", "#171816", "#A8412D", "#B9B4A8", "#FFFFFF"],
+      "materials": ["matte archival ground", "thin registration rules", "honest phone photography", "compact stage captions"],
+      "viewport": "A narrow factual and contact rail anchors the left; the remaining viewport is an asymmetric project wall with one dominant finished image, smaller before/during evidence, and the next project entering at the fold.",
+      "risk": "The dominant image could still imply a pristine-photo dependency unless weaker supporting frames remain visibly first-class.",
+      "comp": ".impeccable/mocks/documented-work-evidence-rail.png"
+    },
+    {
+      "id": "transformation-fold",
+      "label": "Transformation Fold",
+      "kicker": "COMPOSITION 02",
+      "lineage": "Documented Work — staged transformation sequence",
+      "thesis": "The first viewport makes change itself the hero, moving from rough documentation to the finished result without requiring a perfect matched pair.",
+      "palette": ["#EEEAE1", "#151615", "#9B3E2A", "#C8C1B4", "#FAF8F3"],
+      "materials": ["quiet documentary frames", "stage markers", "measured crops", "plain factual labels"],
+      "viewport": "A wide horizontal sequence crosses the fold: small before and during frames lead into a larger after image, while the business identity and direct contact controls sit in a calm band above and the inquiry path remains visible below.",
+      "risk": "If the sequence becomes too diagrammatic, the homepage may feel like a case-study template rather than a living project archive.",
+      "comp": ".impeccable/mocks/documented-work-transformation-fold.png"
+    },
+    {
+      "id": "living-index",
+      "label": "Living Project Index",
+      "kicker": "COMPOSITION 03",
+      "lineage": "Documented Work — browsable editorial project register",
+      "thesis": "A compact project register lets visitors scan breadth, then enlarges whichever piece of evidence deserves attention.",
+      "palette": ["#F6F3EC", "#111210", "#A7432D", "#989388", "#FFFFFF"],
+      "materials": ["editorial index rules", "variable photographic windows", "stage tags", "quiet numerical navigation"],
+      "viewport": "A large active project image occupies one side while an editorial index and irregular evidence strip occupy the other; direct call and text remain pinned in the header and the inquiry action closes the first viewport.",
+      "risk": "The index interaction must remain obvious on touch devices and cannot hide evidence behind hover-only behavior.",
+      "comp": ".impeccable/mocks/documented-work-living-index.png"
+    }
+  ],
+  "reroll": false,
+  "buildPath": {"value": "comp", "toggle": false},
+  "canon": false,
+  "steer": true
+}

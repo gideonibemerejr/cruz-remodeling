@@ -12,12 +12,16 @@ export const SITE_SETTINGS_QUERY = defineQuery(`*[_id == "siteSettings"][0]{
 export const HOMEPAGE_QUERY = defineQuery(`*[_id == "homepage"][0]{
   headline, introduction, primaryActionLabel,
   "featuredServices": featuredServices[]->{_id, name, "slug": slug.current, summary, image${imageProjection}},
-  "featuredProjects": featuredProjects[]->{_id, title, "slug": slug.current, summary, coverImage${imageProjection}, services[]->{_id,name}},
+  "featuredProjects": featuredProjects[]->{
+    _id, title, "slug": slug.current, summary, coverImage${imageProjection}, services[]->{_id,name},
+    beforeAfterPairs[]{_key, caption, beforeImage${imageProjection}, afterImage${imageProjection}}
+  },
   seo{title, description, noIndex, sharingImage${imageProjection}}
 }`);
 
 export const PROJECTS_QUERY = defineQuery(`*[_type == "project" && defined(slug.current)] | order(featured desc, _updatedAt desc){
-  _id, title, "slug": slug.current, summary, coverImage${imageProjection}, services[]->{_id,name}
+  _id, title, "slug": slug.current, summary, coverImage${imageProjection}, services[]->{_id,name},
+  beforeAfterPairs[]{_key, caption, beforeImage${imageProjection}, afterImage${imageProjection}}
 }`);
 
 export const PROJECT_QUERY = defineQuery(`*[_type == "project" && slug.current == $slug][0]{
