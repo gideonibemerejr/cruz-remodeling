@@ -2,7 +2,6 @@
 import React, { useCallback, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { FaAngleRight } from "react-icons/fa6";
 import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
 
 import useSubmitInquiry, {
@@ -159,13 +158,13 @@ const Contact = () => {
 	const busy = isSubmitting || isPending;
 
 	return (
-		<section id="contact">
+		<section id="inquiry" aria-labelledby="inquiry-heading">
 			<div className="container">
 				<div className="section_header overflow-hidden">
 					<p className="subtitle" data-aos="fade-down" data-aos-delay="400">
 						Get In Touch
 					</p>
-					<h2 className="title animateText !normal-case">
+					<h2 id="inquiry-heading" className="title">
 						Ready to Start Your Project?
 					</h2>
 					<p data-aos="fade-up" data-aos-delay="800">
@@ -177,7 +176,7 @@ const Contact = () => {
 							<span className="relative z-10">Call 281-727-8247</span>
 							<span className="btn_expand">
 								<span className="btn_icon">
-									<FaAngleRight />
+									<span aria-hidden="true">→</span>
 								</span>
 							</span>
 						</ContactLink>
@@ -185,7 +184,7 @@ const Contact = () => {
 							<span className="relative z-10">Text 281-727-8247</span>
 							<span className="btn_expand">
 								<span className="btn_icon">
-									<FaAngleRight />
+									<span aria-hidden="true">→</span>
 								</span>
 							</span>
 						</ContactLink>
@@ -200,7 +199,7 @@ const Contact = () => {
 							</h3>
 							<p className="text-neutral">
 								Thanks for reaching out. Your project request has been received
-								and Cruz Remodeling Painting &amp; More will follow up using
+								and Cruz Remodeling will follow up using
 								the contact details you provided.
 							</p>
 							<p className="text-neutral">
@@ -534,7 +533,7 @@ const Contact = () => {
 									</span>
 									<span className="btn_expand">
 										<span className="btn_icon">
-											<FaAngleRight />
+											<span aria-hidden="true">→</span>
 										</span>
 									</span>
 								</button>

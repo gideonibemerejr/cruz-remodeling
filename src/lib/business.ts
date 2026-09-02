@@ -4,7 +4,7 @@
 // years-in-business, response-time, price, rating, or availability claims.
 export const BUSINESS = {
 	publicName:
-		process.env.BUSINESS_PUBLIC_NAME ?? "Cruz Remodeling Painting & More",
+		process.env.BUSINESS_PUBLIC_NAME ?? "Cruz Remodeling",
 	market: "Residential Remodeling",
 	slogan: "Making your vision a reality.",
 	phoneDisplay: "281-727-8247",

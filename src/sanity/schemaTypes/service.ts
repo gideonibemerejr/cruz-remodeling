@@ -45,6 +45,13 @@ export const service = defineType({
 				}),
 			],
 		}),
+		defineField({
+			name: "displayOrder",
+			title: "Default order",
+			type: "number",
+			description: "Lower numbers appear first when no homepage order is selected.",
+			validation: (rule) => rule.integer().min(0),
+		}),
 	],
 	preview: { select: { title: "name", media: "image" } },
 });

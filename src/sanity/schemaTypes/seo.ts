@@ -39,5 +39,12 @@ export const seo = defineType({
 				}),
 			],
 		}),
+		defineField({
+			name: "noIndex",
+			title: "Hide from search engines",
+			type: "boolean",
+			description: "Use only when this public page should not appear in search results.",
+			initialValue: false,
+		}),
 	],
 });

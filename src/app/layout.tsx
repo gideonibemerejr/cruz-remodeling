@@ -1,21 +1,6 @@
 import type { Metadata } from "next";
 import "@/assets/css/global.css";
-import "swiper/css";
-import localFont from "next/font/local";
-import { Inter } from "next/font/google";
 import { SITE_URL, BUSINESS } from "@/lib/business";
-
-const calSans = localFont({
-	src: "../fonts/cal-sans/fonts/webfonts/CalSans-Regular.woff2",
-	variable: "--font-primary",
-	display: "swap",
-});
-
-const inter = Inter({
-	subsets: ["latin"],
-	variable: "--font-inter",
-	display: "swap",
-});
 
 // Production is indexable; previews and non-production deployments are not
 // (dossier section 14). Facts come from the approved section 4 set only.
@@ -27,12 +12,12 @@ export const metadata: Metadata = {
 	robots: isProduction
 		? { index: true, follow: true }
 		: { index: false, follow: false },
-	title: `${BUSINESS.publicName} — Residential Remodeling in Houston, TX`,
+	title: BUSINESS.publicName,
 	description:
-		"Residential remodeling in Houston and surrounding areas: painting, sheetrock, flooring, kitchens, bathrooms, carpentry, siding, power washing, patios, porches, fences, and gazebos. Call or text 281-727-8247.",
+		"Contact Cruz Remodeling and view completed remodeling work.",
 	openGraph: {
-		title: `${BUSINESS.publicName} — Residential Remodeling`,
-		description: `${BUSINESS.slogan} Serving Houston, Galveston, College Station, and surrounding areas.`,
+		title: BUSINESS.publicName,
+		description: "Contact Cruz Remodeling and view completed remodeling work.",
 		url: "/",
 		siteName: BUSINESS.publicName,
 		images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
@@ -46,10 +31,7 @@ export default function RootLayout({
 }>) {
 	return (
 		<html lang="en" suppressHydrationWarning={true}>
-			<body
-				className={`${inter.variable} ${calSans.variable} antialiased`}
-				suppressHydrationWarning={true}
-			>
+			<body suppressHydrationWarning={true}>
 				{children}
 			</body>
 		</html>

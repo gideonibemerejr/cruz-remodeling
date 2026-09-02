@@ -171,7 +171,10 @@ for (const project of projectDefinitions) {
 			_ref: serviceIds[slug],
 			_weak: true,
 		})),
+		coverImage: project.images[0],
 		images: project.images,
+		beforeAfterPairs: [],
+		featured: true,
 	});
 	projectIds.push(id);
 }
